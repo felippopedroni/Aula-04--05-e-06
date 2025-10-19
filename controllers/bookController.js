@@ -11,7 +11,7 @@ const createBook = async (req, res) => {
         res.status(500).json({ error: "erro ao criar livro" });
     }
 };
-
+//lista de livros
 const listBooks = async (req, res) => {
     try {
         let query = {};
